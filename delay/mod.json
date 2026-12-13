@@ -1,0 +1,59 @@
+{
+  "apexMod": 2,
+  "minEngine": "0.1.0",
+  "madeWith": "0.3.0-rc.23",
+  "id": "delay",
+  "title": "Bring back json-server's --delay <ms> option to simulate a slow API",
+  "author": "ModJolt",
+  "app": "typicode/json-server",
+  "upstream": "https://github.com/typicode/json-server.git",
+  "base": {
+    "ref": "v1.0.0-beta.15",
+    "sha": "89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea"
+  },
+  "requires": [],
+  "checks": [
+    {
+      "name": "delay-applied",
+      "run": "node \"$MODJOLT_CHECKS/delay.mjs\" slow"
+    },
+    {
+      "name": "stock-unchanged",
+      "run": "node \"$MODJOLT_CHECKS/delay.mjs\" unchanged"
+    }
+  ],
+  "files": [
+    "src/app.test.ts",
+    "src/app.ts",
+    "src/bin.ts"
+  ],
+  "guards": [
+    "stock-unchanged"
+  ],
+  "evidence": {
+    "state": "verified",
+    "proven": [
+      "delay-applied"
+    ],
+    "guards": [
+      "stock-unchanged"
+    ],
+    "on": {
+      "version": "v1.0.0-beta.15",
+      "commit": "89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea",
+      "os": "darwin-arm64",
+      "node": "22.22.1",
+      "date": "2026-12-12"
+    }
+  },
+  "setup": {
+    "install": "corepack pnpm install --frozen-lockfile",
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "hints": [
+      "package.json has a build script (rm -rf lib && tsc). If the app must be built before it runs: modjolt config build \"npm run build\""
+    ],
+    "run": "node {copy}/lib/bin.js",
+    "build": "rm -rf lib && node_modules/.bin/tsc"
+  },
+  "hash": "8fe2e43161a5d879cfdbc8afaf38894f9cbe20322d189a8f6aeec161f1bf29e5"
+}

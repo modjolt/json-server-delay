@@ -1,0 +1,92 @@
+[
+  {
+    "request": "GET /posts",
+    "status": 200,
+    "type": "application/json",
+    "body": "[\n  {\n    \"id\": \"1\",\n    \"title\": \"Hello from a slow API\",\n    \"views\": 120,\n    \"authorId\": \"1\"\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Second test post\",\n    \"views\": 45,\n    \"authorId\": \"2\"\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Third test post\",\n    \"views\": 300,\n    \"authorId\": \"1\"\n  }\n]"
+  },
+  {
+    "request": "GET /posts/1",
+    "status": 200,
+    "type": "application/json",
+    "body": "{\n  \"id\": \"1\",\n  \"title\": \"Hello from a slow API\",\n  \"views\": 120,\n  \"authorId\": \"1\"\n}"
+  },
+  {
+    "request": "GET /posts?views_gt=100",
+    "status": 200,
+    "type": "application/json",
+    "body": "[\n  {\n    \"id\": \"1\",\n    \"title\": \"Hello from a slow API\",\n    \"views\": 120,\n    \"authorId\": \"1\"\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Third test post\",\n    \"views\": 300,\n    \"authorId\": \"1\"\n  }\n]"
+  },
+  {
+    "request": "GET /posts?_sort=-views",
+    "status": 200,
+    "type": "application/json",
+    "body": "[\n  {\n    \"id\": \"3\",\n    \"title\": \"Third test post\",\n    \"views\": 300,\n    \"authorId\": \"1\"\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Hello from a slow API\",\n    \"views\": 120,\n    \"authorId\": \"1\"\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Second test post\",\n    \"views\": 45,\n    \"authorId\": \"2\"\n  }\n]"
+  },
+  {
+    "request": "GET /posts?_page=1&_per_page=2",
+    "status": 200,
+    "type": "application/json",
+    "body": "{\n  \"first\": 1,\n  \"prev\": null,\n  \"next\": 2,\n  \"last\": 2,\n  \"pages\": 2,\n  \"items\": 3,\n  \"data\": [\n    {\n      \"id\": \"1\",\n      \"title\": \"Hello from a slow API\",\n      \"views\": 120,\n      \"authorId\": \"1\"\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Second test post\",\n      \"views\": 45,\n      \"authorId\": \"2\"\n    }\n  ]\n}"
+  },
+  {
+    "request": "GET /posts?_embed=comments",
+    "status": 200,
+    "type": "application/json",
+    "body": "[\n  {\n    \"id\": \"1\",\n    \"title\": \"Hello from a slow API\",\n    \"views\": 120,\n    \"authorId\": \"1\",\n    \"comments\": [\n      {\n        \"id\": \"1\",\n        \"text\": \"First test comment\",\n        \"postId\": \"1\"\n      }\n    ]\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Second test post\",\n    \"views\": 45,\n    \"authorId\": \"2\",\n    \"comments\": []\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Third test post\",\n    \"views\": 300,\n    \"authorId\": \"1\",\n    \"comments\": [\n      {\n        \"id\": \"2\",\n        \"text\": \"Another test comment\",\n        \"postId\": \"3\"\n      }\n    ]\n  }\n]"
+  },
+  {
+    "request": "GET /comments?postId=1",
+    "status": 200,
+    "type": "application/json",
+    "body": "[]"
+  },
+  {
+    "request": "GET /profile",
+    "status": 200,
+    "type": "application/json",
+    "body": "{\n  \"name\": \"Demo User\"\n}"
+  },
+  {
+    "request": "GET /posts/999",
+    "status": 404,
+    "type": "application/json",
+    "body": "{\n  \"error\": \"Not Found\"\n}"
+  },
+  {
+    "request": "GET /nothing-here",
+    "status": 404,
+    "type": "application/json",
+    "body": "{\n  \"error\": \"Not Found\"\n}"
+  },
+  {
+    "request": "POST /posts {\"title\":\"Posted by the check\",\"views\":1}",
+    "status": 201,
+    "type": "application/json",
+    "body": "{\n  \"title\": \"Posted by the check\",\n  \"views\": 1,\n  \"id\": \"<new-id-1>\"\n}"
+  },
+  {
+    "request": "PATCH /posts/2 {\"views\":46}",
+    "status": 200,
+    "type": "application/json",
+    "body": "{\n  \"id\": \"2\",\n  \"title\": \"Second test post\",\n  \"views\": 46,\n  \"authorId\": \"2\"\n}"
+  },
+  {
+    "request": "DELETE /comments/2",
+    "status": 200,
+    "type": "application/json",
+    "body": "{\n  \"id\": \"2\",\n  \"text\": \"Another test comment\",\n  \"postId\": \"3\"\n}"
+  },
+  {
+    "request": "GET /posts",
+    "status": 200,
+    "type": "application/json",
+    "body": "[\n  {\n    \"id\": \"1\",\n    \"title\": \"Hello from a slow API\",\n    \"views\": 120,\n    \"authorId\": \"1\"\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Second test post\",\n    \"views\": 46,\n    \"authorId\": \"2\"\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Third test post\",\n    \"views\": 300,\n    \"authorId\": \"1\"\n  },\n  {\n    \"title\": \"Posted by the check\",\n    \"views\": 1,\n    \"id\": \"<new-id-1>\"\n  }\n]"
+  },
+  {
+    "request": "GET /comments",
+    "status": 200,
+    "type": "application/json",
+    "body": "[\n  {\n    \"id\": \"1\",\n    \"text\": \"First test comment\",\n    \"postId\": \"1\"\n  }\n]"
+  }
+]
