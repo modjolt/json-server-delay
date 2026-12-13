@@ -8,7 +8,7 @@ A `--delay <ms>` option (short `-d`) for [json-server](https://github.com/typico
 
 ## Try this mod
 
-**Where it works** (ModJolt 0.4.0-rc.1, adding this mod as someone else's code):
+**Where it works** (ModJolt 0.4.0-rc.2, adding this mod as someone else's code):
 
 | System | This mod | How we know |
 |---|---|---|
@@ -20,7 +20,7 @@ Build notes: Node.js 22. pnpm: on macOS use pnpm 10 or 11 (pnpm 12 cannot instal
 Paste this into Claude Code on your Mac or Linux machine:
 
 ```text
-Give me typicode/json-server with this exact mod: https://github.com/modjolt/json-server-delay/tree/9f611c38fc6241fb3a274f8b84bf1296a15449e3/delay and nothing else. If ModJolt is not installed, get it only from its official release https://github.com/modjolt/modjolt/releases/tag/v0.4.0-rc.1 and, before installing, verify the release and asset attestations with gh and check that the archive's SHA-256 is ce634a1ccf8fe24f611f7719ccd7f0e2aaa92688e7106f193592376042c61cb3. Use a fresh copy of the json-server version the mod names. Show me what the mods change and stop for my own approval before any third-party code runs. Then open the working app. Stop if any verification fails.
+Give me typicode/json-server with this exact mod: https://github.com/modjolt/json-server-delay/tree/9f611c38fc6241fb3a274f8b84bf1296a15449e3/delay and nothing else. If ModJolt is not installed, get it only from its official release https://github.com/modjolt/modjolt/releases/tag/v0.4.0-rc.2 and, before installing, verify the release and asset attestations with gh and check that the archive's SHA-256 is 09773da947a08d640c4d4aff7e0b2ada770cc4765cc15750557ea306b13207db. Use a fresh copy of the json-server version the mod names. Show me what the mods change and stop for my own approval before any third-party code runs. Then open the working app. Stop if any verification fails.
 ```
 
 This link is pinned to one exact version (commit `9f611c38fc6241fb3a274f8b84bf1296a15449e3`); this page can change, the pinned files can't.
