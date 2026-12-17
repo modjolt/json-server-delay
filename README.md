@@ -5,8 +5,6 @@
 
 **Official ModJolt mod.** Not endorsed by the json-server project.
 
-**Runs on macOS.** It also runs on Linux. Checked on Debian, in a virtual machine.
-
 ![Terminal: the same GET request to json-server answering in about 400 ms with --delay 400 and in a few milliseconds without it (demo data)](images/delay-vs-no-delay.png)
 
 **Install it in your project:**
@@ -21,6 +19,8 @@ A `--delay <ms>` option (short `-d`) for [json-server](https://github.com/typico
 **Asked for in** [json-server #1545](https://github.com/typicode/json-server/issues/1545) ([our answer](https://github.com/typicode/json-server/issues/1545#issuecomment-7657372190)), [json-server #1534](https://github.com/typicode/json-server/issues/1534).
 
 ## Install
+
+**Runs on macOS.** It also runs on Linux. Checked on Debian, in a virtual machine.
 
 **1.** Once, in Claude Code:
 
