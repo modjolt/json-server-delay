@@ -5,7 +5,7 @@
 
 **Official ModJolt mod.** Not endorsed by the json-server project.
 
-**Runs on macOS.** It also runs on Linux. The checks ran in a Debian virtual machine, not on hardware.
+**Runs on macOS.** It also runs on Linux. Checked on Debian, in a virtual machine.
 
 ![Terminal: the same GET request to json-server answering in about 400 ms with --delay 400 and in a few milliseconds without it (demo data)](images/delay-vs-no-delay.png)
 
@@ -47,7 +47,7 @@ Nothing from the mod runs until you approve it in your own terminal. The link is
 | | Application runtime | Check record |
 |---|---|---|
 | macOS | Native. | 2026-12-12, on a Mac. Code: json-server v1.0.0-beta.15, mod tree `9f611c38fc6241fb3a274f8b84bf1296a15449e3`. Evidence: `delay/images/delay-vs-no-delay.png` in that tree. Checks: `delay-applied` and `stock-unchanged`. |
-| Linux | The app runs on Linux. | Debian 13 virtual machine, not hardware. Date not recorded. Code: json-server v1.0.0-beta.15, mod tree `9f611c38fc6241fb3a274f8b84bf1296a15449e3`. |
+| Linux | The app runs on Linux. | Debian 13 virtual machine. Code: json-server v1.0.0-beta.15, mod tree `9f611c38fc6241fb3a274f8b84bf1296a15449e3`. |
 
 Checked with Node.js 22. pnpm: on macOS use pnpm 10 or 11 (pnpm 12 cannot install isolated). Builds the app before its checks.
 
