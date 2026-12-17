@@ -9,6 +9,13 @@
 
 ![Terminal: the same GET request to json-server answering in about 400 ms with --delay 400 and in a few milliseconds without it (demo data)](images/delay-vs-no-delay.png)
 
+**Install it in your project:**
+
+```bash
+npm i -D "json-server@https://github.com/modjolt/json-server-delay/releases/download/v1.0.0-beta.15-1/json-server.tgz"
+npx json-server db.json --delay 700
+```
+
 A `--delay <ms>` option (short `-d`) for [json-server](https://github.com/typicode/json-server) **v1.0.0-beta.15**, the version `npm install json-server` gives today: every API answer waits that long, so you can see how your front end behaves against a slow API without throttling the whole browser.
 
 ## Install
