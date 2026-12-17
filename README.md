@@ -18,6 +18,8 @@ npx json-server db.json --delay 700
 
 A `--delay <ms>` option (short `-d`) for [json-server](https://github.com/typicode/json-server) **v1.0.0-beta.15**, the version `npm install json-server` gives today: every API answer waits that long, so you can see how your front end behaves against a slow API without throttling the whole browser.
 
+**Asked for in** [json-server #1545](https://github.com/typicode/json-server/issues/1545) ([our answer](https://github.com/typicode/json-server/issues/1545#issuecomment-7657372190)), [json-server #1534](https://github.com/typicode/json-server/issues/1534).
+
 ## Install
 
 **1.** Once, in Claude Code:
