@@ -3,7 +3,7 @@
 <!-- modjolt:generated start -->
 <img src="images/modjolt-mark.png" alt="ModJolt" width="160">
 
-**Official ModJolt mod.** Not endorsed by the json-server project.
+**Official [ModJolt](https://github.com/modjolt/modjolt) mod.** ModJolt: you describe the feature you want in an app, Claude Code builds it, and ModJolt keeps it working when the app updates. Not endorsed by the json-server project.
 
 ![Terminal: the same GET request to json-server answering in about 400 ms with --delay 400 and in a few milliseconds without it (demo data)](images/delay-vs-no-delay.png)
 
